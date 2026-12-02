@@ -1,15 +1,15 @@
 {
-  "version": "1.0.9",
-  "name": "Trabekprey-DL Pro v1.0.9",
+  "version": "1.0.10",
+  "name": "Trabekprey-DL Pro v1.0.10",
   "release_date": "2026-12-02",
   "min_app_version": "1.0.0",
   "changelog": [
-    "ផ្លាស់ប្តូរប្រព័ន្ធ Activate License ថ្មី (Offline Machine Code ទម្រង់ XXXX-XXXX-XXXX-XXXX + Gmail)",
-    "លែងត្រូវការភ្ជាប់ Google Login / Browser ទៀតហើយ (Tools Download PC)",
-    "ពង្រឹងសុវត្ថិភាព Code ១ ប្រើបានតែ ១ Device និងផ្ទៀងផ្ទាត់ Gmail ត្រឹមត្រូវ ១០០%",
-    "រក្សាមុខងារទាញយក Hongguo VIP 1080p (UniDbg Native ARM + CENC Decryption) ពេញលេញ"
+    "ជួសជុលបញ្ហាគាំង 0% ពេលទាញយកច្រើនភាគព្រមគ្នា (Fix UniDbg Sign725 deadlock & UC_ERR_READ_UNMAPPED auto-recovery)",
+    "បង្កើនល្បឿនទាញយក 5 ភាគព្រមគ្នាដោយប្រើ Strict Serialized Sign Queue & Shared Batch Resolver",
+    "លែងជាប់គាំងលើការទាញ Poster មុនពេល Workers ចាប់ផ្ដើមទាញវីដេអូ",
+    "រក្សាប្រព័ន្ធ Offline RSA License Activation (Tools Download PC) ពេញលេញ"
   ],
-  "download_url": "https://github.com/leng121212/Pc_dl_PL/releases/download/v1.0.9/Trabekprey_DL_Pro_Update.zip",
-  "installer_url": "https://github.com/leng121212/Pc_dl_PL/releases/download/v1.0.9/Trabekprey_DL_Pro_1.0.9_Setup.exe",
+  "download_url": "https://github.com/leng121212/Pc_dl_PL/releases/download/v1.0.10/Trabekprey_DL_Pro_Update.zip",
+  "installer_url": "https://github.com/leng121212/Pc_dl_PL/releases/download/v1.0.10/Trabekprey_DL_Pro_1.0.10_Setup.exe",
   "mandatory": false
 }
