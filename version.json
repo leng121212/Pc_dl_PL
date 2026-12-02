@@ -1,15 +1,15 @@
 {
-  "version": "1.0.8",
-  "name": "Trabekprey-DL Pro v1.0.8",
-  "release_date": "2026-11-28",
+  "version": "1.0.9",
+  "name": "Trabekprey-DL Pro v1.0.9",
+  "release_date": "2026-12-02",
   "min_app_version": "1.0.0",
   "changelog": [
-    "ដោះសោរគ្រប់ភាគ VIP & Locked លើ Hongguo ១០០% ដោយប្រើ UniDbg Native ARM Emulation",
-    "ដោះស្រាយការទាញយកកម្រិត Full HD (1080p) និង Whitebox AES CENC Decryption ដោយស្វ័យប្រវត្ត",
-    "ពង្រីកការទាញយក Catalog រឿងពេញ (គ្រប់ភាគទាំងអស់ រហូតដល់ 143+ ភាគ មិនមែនត្រឹមតែ 5 ភាគ)",
-    "អាប់ដេតម៉ាស៊ីន Auto-Updater ឱ្យទាញយក និងតម្លើងកំណែថ្មីលឿន និងរលូនបំផុត"
+    "ផ្លាស់ប្តូរប្រព័ន្ធ Activate License ថ្មី (Offline Machine Code ទម្រង់ XXXX-XXXX-XXXX-XXXX + Gmail)",
+    "លែងត្រូវការភ្ជាប់ Google Login / Browser ទៀតហើយ (Tools Download PC)",
+    "ពង្រឹងសុវត្ថិភាព Code ១ ប្រើបានតែ ១ Device និងផ្ទៀងផ្ទាត់ Gmail ត្រឹមត្រូវ ១០០%",
+    "រក្សាមុខងារទាញយក Hongguo VIP 1080p (UniDbg Native ARM + CENC Decryption) ពេញលេញ"
   ],
-  "download_url": "https://github.com/leng121212/Pc_dl_PL/releases/download/v1.0.8/Trabekprey_DL_Pro_Update.zip",
-  "installer_url": "https://github.com/leng121212/Pc_dl_PL/releases/download/v1.0.8/Trabekprey_DL_Pro_1.0.8_Setup.exe",
+  "download_url": "https://github.com/leng121212/Pc_dl_PL/releases/download/v1.0.9/Trabekprey_DL_Pro_Update.zip",
+  "installer_url": "https://github.com/leng121212/Pc_dl_PL/releases/download/v1.0.9/Trabekprey_DL_Pro_1.0.9_Setup.exe",
   "mandatory": false
 }
